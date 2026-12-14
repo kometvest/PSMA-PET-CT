@@ -1,0 +1,18 @@
+[2026-12-13 17:52:43] device: mps
+[2026-12-13 17:52:58] clients: ['GE-D690|18F-PSMA-1007', 'GE-D690|68Ga-PSMA-11', 'Siemens-TruePoint|68Ga-PSMA-11', 'Siemens-mCT|18F-PSMA-1007']
+[2026-12-13 17:52:58] arms: ['centralized'] -> 1 runs x 1 seeds on mps; U-Net params: 1,942,289; budget 120 epochs
+[2026-12-13 17:53:21]     centralized epoch   1/120  val=0.2703
+[2026-12-13 17:56:37]     centralized epoch  10/120  val=0.4578
+[2026-12-13 18:00:09]     centralized epoch  20/120  val=0.5377
+[2026-12-13 18:03:41]     centralized epoch  30/120  val=0.5225
+[2026-12-13 18:07:13]     centralized epoch  40/120  val=0.3265
+[2026-12-13 18:10:45]     centralized epoch  50/120  val=0.5123
+[2026-12-13 18:14:16]     centralized epoch  60/120  val=0.5105
+[2026-12-13 18:17:48]     centralized epoch  70/120  val=0.2071
+[2026-12-13 18:21:20]     centralized epoch  80/120  val=0.5316
+[2026-12-13 18:24:51]     centralized epoch  90/120  val=0.5668
+[2026-12-13 18:28:23]     centralized epoch 100/120  val=0.5518
+[2026-12-13 18:31:55]     centralized epoch 110/120  val=0.5425
+[2026-12-13 18:35:27]     centralized epoch 120/120  val=0.3409
+[2026-12-13 18:35:29] [seed 0] centralized                                2551s  test Dice {'GE-D690|18F-PSMA-1007': 0.503, 'GE-D690|68Ga-PSMA-11': 0.407, 'Siemens-TruePoint|68Ga-PSMA-11': 0.535, 'Siemens-mCT|18F-PSMA-1007': 0.639}
+[2026-12-13 18:35:29] done in 42.5 min

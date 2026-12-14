@@ -1,0 +1,438 @@
+[2026-12-13 18:41:25] device: mps
+[2026-12-13 18:41:41] clients: ['GE-D690|18F-PSMA-1007', 'GE-D690|68Ga-PSMA-11', 'Siemens-TruePoint|68Ga-PSMA-11', 'Siemens-mCT|18F-PSMA-1007']
+[2026-12-13 18:41:41] arms: ['centralized', 'local', 'fedavg', 'loco_fedavg', 'loco_centralized'] -> 14 runs x 3 seeds on mps; U-Net params: 1,942,289; budget 80 epochs
+[2026-12-13 18:42:04]     centralized epoch   1/80  val=0.2703
+[2026-12-13 18:45:19]     centralized epoch  10/80  val=0.4578
+[2026-12-13 18:48:59]     centralized epoch  20/80  val=0.5377
+[2026-12-13 18:52:42]     centralized epoch  30/80  val=0.5225
+[2026-12-13 18:56:24]     centralized epoch  40/80  val=0.3265
+[2026-12-13 19:00:06]     centralized epoch  50/80  val=0.5123
+[2026-12-13 19:03:52]     centralized epoch  60/80  val=0.5105
+[2026-12-13 19:07:37]     centralized epoch  70/80  val=0.2071
+[2026-12-13 19:11:14]     centralized epoch  80/80  val=0.5316
+[2026-12-13 19:11:17] [seed 0] centralized                                1776s  test Dice {'GE-D690|18F-PSMA-1007': 0.483, 'GE-D690|68Ga-PSMA-11': 0.394, 'Siemens-TruePoint|68Ga-PSMA-11': 0.52, 'Siemens-mCT|18F-PSMA-1007': 0.635}
+[2026-12-13 19:11:29]     local:GE-D690|18F-PSMA-1007 epoch   1/80  val=0.2054
+[2026-12-13 19:12:10]     local:GE-D690|18F-PSMA-1007 epoch  10/80  val=0.2638
+[2026-12-13 19:12:54]     local:GE-D690|18F-PSMA-1007 epoch  20/80  val=0.2487
+[2026-12-13 19:13:38]     local:GE-D690|18F-PSMA-1007 epoch  30/80  val=0.3620
+[2026-12-13 19:14:23]     local:GE-D690|18F-PSMA-1007 epoch  40/80  val=0.4046
+[2026-12-13 19:15:10]     local:GE-D690|18F-PSMA-1007 epoch  50/80  val=0.4309
+[2026-12-13 19:15:54]     local:GE-D690|18F-PSMA-1007 epoch  60/80  val=0.3453
+[2026-12-13 19:16:38]     local:GE-D690|18F-PSMA-1007 epoch  70/80  val=0.3651
+[2026-12-13 19:17:24]     local:GE-D690|18F-PSMA-1007 epoch  80/80  val=0.4668
+[2026-12-13 19:17:26] [seed 0] local:GE-D690|18F-PSMA-1007                 365s  test Dice {'GE-D690|18F-PSMA-1007': 0.439, 'GE-D690|68Ga-PSMA-11': 0.319, 'Siemens-TruePoint|68Ga-PSMA-11': 0.399, 'Siemens-mCT|18F-PSMA-1007': 0.506}
+[2026-12-13 19:17:35]     local:GE-D690|68Ga-PSMA-11 epoch   1/80  val=0.1556
+[2026-12-13 19:18:24]     local:GE-D690|68Ga-PSMA-11 epoch  10/80  val=0.2350
+[2026-12-13 19:19:16]     local:GE-D690|68Ga-PSMA-11 epoch  20/80  val=0.1738
+[2026-12-13 19:20:09]     local:GE-D690|68Ga-PSMA-11 epoch  30/80  val=0.2012
+[2026-12-13 19:21:01]     local:GE-D690|68Ga-PSMA-11 epoch  40/80  val=0.3858
+[2026-12-13 19:21:54]     local:GE-D690|68Ga-PSMA-11 epoch  50/80  val=0.3969
+[2026-12-13 19:22:47]     local:GE-D690|68Ga-PSMA-11 epoch  60/80  val=0.4234
+[2026-12-13 19:23:40]     local:GE-D690|68Ga-PSMA-11 epoch  70/80  val=0.3384
+[2026-12-13 19:24:33]     local:GE-D690|68Ga-PSMA-11 epoch  80/80  val=0.0000
+[2026-12-13 19:24:35] [seed 0] local:GE-D690|68Ga-PSMA-11                  428s  test Dice {'GE-D690|18F-PSMA-1007': 0.448, 'GE-D690|68Ga-PSMA-11': 0.324, 'Siemens-TruePoint|68Ga-PSMA-11': 0.366, 'Siemens-mCT|18F-PSMA-1007': 0.53}
+[2026-12-13 19:24:41]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch   1/80  val=0.0669
+[2026-12-13 19:25:13]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  10/80  val=0.1145
+[2026-12-13 19:25:50]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  20/80  val=0.1526
+[2026-12-13 19:26:26]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  30/80  val=0.4952
+[2026-12-13 19:27:01]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  40/80  val=0.4646
+[2026-12-13 19:27:37]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  50/80  val=0.5154
+[2026-12-13 19:28:13]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  60/80  val=0.5159
+[2026-12-13 19:28:48]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  70/80  val=0.4914
+[2026-12-13 19:29:24]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  80/80  val=0.3838
+[2026-12-13 19:29:28] [seed 0] local:Siemens-TruePoint|68Ga-PSMA-11        292s  test Dice {'GE-D690|18F-PSMA-1007': 0.416, 'GE-D690|68Ga-PSMA-11': 0.321, 'Siemens-TruePoint|68Ga-PSMA-11': 0.431, 'Siemens-mCT|18F-PSMA-1007': 0.548}
+[2026-12-13 19:29:42]     local:Siemens-mCT|18F-PSMA-1007 epoch   1/80  val=0.3902
+[2026-12-13 19:31:10]     local:Siemens-mCT|18F-PSMA-1007 epoch  10/80  val=0.4638
+[2026-12-13 19:32:46]     local:Siemens-mCT|18F-PSMA-1007 epoch  20/80  val=0.4306
+[2026-12-13 19:34:23]     local:Siemens-mCT|18F-PSMA-1007 epoch  30/80  val=0.5609
+[2026-12-13 19:36:00]     local:Siemens-mCT|18F-PSMA-1007 epoch  40/80  val=0.5795
+[2026-12-13 19:37:37]     local:Siemens-mCT|18F-PSMA-1007 epoch  50/80  val=0.5396
+[2026-12-13 19:39:13]     local:Siemens-mCT|18F-PSMA-1007 epoch  60/80  val=0.5950
+[2026-12-13 19:40:49]     local:Siemens-mCT|18F-PSMA-1007 epoch  70/80  val=0.5732
+[2026-12-13 19:42:24]     local:Siemens-mCT|18F-PSMA-1007 epoch  80/80  val=0.5908
+[2026-12-13 19:42:27] [seed 0] local:Siemens-mCT|18F-PSMA-1007             778s  test Dice {'GE-D690|18F-PSMA-1007': 0.463, 'GE-D690|68Ga-PSMA-11': 0.286, 'Siemens-TruePoint|68Ga-PSMA-11': 0.443, 'Siemens-mCT|18F-PSMA-1007': 0.62}
+[2026-12-13 19:43:12]     fedavg round   1/80  val=0.2030
+[2026-12-13 19:47:55]     fedavg round  10/80  val=0.3298
+[2026-12-13 19:54:10]     fedavg round  20/80  val=0.4470
+[2026-12-13 19:59:44]     fedavg round  30/80  val=0.4665
+[2026-12-13 20:03:58]     fedavg round  40/80  val=0.5359
+[2026-12-13 20:08:13]     fedavg round  50/80  val=0.5135
+[2026-12-13 20:12:38]     fedavg round  60/80  val=0.5434
+[2026-12-13 20:16:44]     fedavg round  70/80  val=0.5243
+[2026-12-13 20:20:46]     fedavg round  80/80  val=0.5439
+[2026-12-13 20:20:49] [seed 0] fedavg                                     2296s  test Dice {'GE-D690|18F-PSMA-1007': 0.491, 'GE-D690|68Ga-PSMA-11': 0.388, 'Siemens-TruePoint|68Ga-PSMA-11': 0.47, 'Siemens-mCT|18F-PSMA-1007': 0.648}
+[2026-12-13 20:21:26]     loco_fedavg:GE-D690|18F-PSMA-1007 round   1/80  val=0.2044
+[2026-12-13 20:26:31]     loco_fedavg:GE-D690|18F-PSMA-1007 round  10/80  val=0.3359
+[2026-12-13 20:33:18]     loco_fedavg:GE-D690|18F-PSMA-1007 round  20/80  val=0.4445
+[2026-12-13 20:39:13]     loco_fedavg:GE-D690|18F-PSMA-1007 round  30/80  val=0.5214
+[2026-12-13 20:43:50]     loco_fedavg:GE-D690|18F-PSMA-1007 round  40/80  val=0.5167
+[2026-12-13 20:47:52]     loco_fedavg:GE-D690|18F-PSMA-1007 round  50/80  val=0.5595
+[2026-12-13 20:52:40]     loco_fedavg:GE-D690|18F-PSMA-1007 round  60/80  val=0.5964
+[2026-12-13 20:56:38]     loco_fedavg:GE-D690|18F-PSMA-1007 round  70/80  val=0.5754
+[2026-12-13 21:00:13]     loco_fedavg:GE-D690|18F-PSMA-1007 round  80/80  val=0.5785
+[2026-12-13 21:00:17] [seed 0] loco_fedavg:GE-D690|18F-PSMA-1007          2362s  test Dice {'GE-D690|18F-PSMA-1007': 0.522, 'GE-D690|68Ga-PSMA-11': 0.406, 'Siemens-TruePoint|68Ga-PSMA-11': 0.511, 'Siemens-mCT|18F-PSMA-1007': 0.657}
+[2026-12-13 21:00:58]     loco_fedavg:GE-D690|68Ga-PSMA-11 round   1/80  val=0.2668
+[2026-12-13 21:06:07]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  10/80  val=0.3547
+[2026-12-13 21:11:33]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  20/80  val=0.4327
+[2026-12-13 21:17:02]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  30/80  val=0.5271
+[2026-12-13 21:22:28]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  40/80  val=0.5401
+[2026-12-13 21:28:20]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  50/80  val=0.5617
+[2026-12-13 21:33:34]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  60/80  val=0.5639
+[2026-12-13 21:38:49]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  70/80  val=0.5613
+[2026-12-13 21:44:00]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  80/80  val=0.5857
+[2026-12-13 21:44:11] [seed 0] loco_fedavg:GE-D690|68Ga-PSMA-11           2632s  test Dice {'GE-D690|18F-PSMA-1007': 0.492, 'GE-D690|68Ga-PSMA-11': 0.305, 'Siemens-TruePoint|68Ga-PSMA-11': 0.486, 'Siemens-mCT|18F-PSMA-1007': 0.654}
+[2026-12-13 21:45:35]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round   1/80  val=0.2598
+[2026-12-13 22:07:37]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  10/80  val=0.3647
+[2026-12-13 23:42:24]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  20/80  val=0.4501
+[2026-12-14 00:37:36] device: mps
+[2026-12-14 00:37:49] clients: ['GE-D690|18F-PSMA-1007', 'GE-D690|68Ga-PSMA-11', 'Siemens-TruePoint|68Ga-PSMA-11', 'Siemens-mCT|18F-PSMA-1007']
+[2026-12-14 00:37:49] arms: ['centralized', 'local', 'fedavg', 'loco_fedavg', 'loco_centralized'] -> 14 runs x 3 seeds on mps; U-Net params: 1,942,289; budget 80 epochs
+[2026-12-14 00:37:49] [seed 0] centralized                                1776s  test Dice {'GE-D690|18F-PSMA-1007': 0.483, 'GE-D690|68Ga-PSMA-11': 0.394, 'Siemens-TruePoint|68Ga-PSMA-11': 0.52, 'Siemens-mCT|18F-PSMA-1007': 0.635}
+[2026-12-14 00:37:49] [seed 0] local:GE-D690|18F-PSMA-1007                 365s  test Dice {'GE-D690|18F-PSMA-1007': 0.439, 'GE-D690|68Ga-PSMA-11': 0.319, 'Siemens-TruePoint|68Ga-PSMA-11': 0.399, 'Siemens-mCT|18F-PSMA-1007': 0.506}
+[2026-12-14 00:37:49] [seed 0] local:GE-D690|68Ga-PSMA-11                  428s  test Dice {'GE-D690|18F-PSMA-1007': 0.448, 'GE-D690|68Ga-PSMA-11': 0.324, 'Siemens-TruePoint|68Ga-PSMA-11': 0.366, 'Siemens-mCT|18F-PSMA-1007': 0.53}
+[2026-12-14 00:37:49] [seed 0] local:Siemens-TruePoint|68Ga-PSMA-11        292s  test Dice {'GE-D690|18F-PSMA-1007': 0.416, 'GE-D690|68Ga-PSMA-11': 0.321, 'Siemens-TruePoint|68Ga-PSMA-11': 0.431, 'Siemens-mCT|18F-PSMA-1007': 0.548}
+[2026-12-14 00:37:49] [seed 0] local:Siemens-mCT|18F-PSMA-1007             778s  test Dice {'GE-D690|18F-PSMA-1007': 0.463, 'GE-D690|68Ga-PSMA-11': 0.286, 'Siemens-TruePoint|68Ga-PSMA-11': 0.443, 'Siemens-mCT|18F-PSMA-1007': 0.62}
+[2026-12-14 00:37:49] [seed 0] fedavg                                     2296s  test Dice {'GE-D690|18F-PSMA-1007': 0.491, 'GE-D690|68Ga-PSMA-11': 0.388, 'Siemens-TruePoint|68Ga-PSMA-11': 0.47, 'Siemens-mCT|18F-PSMA-1007': 0.648}
+[2026-12-14 00:37:49] [seed 0] loco_fedavg:GE-D690|18F-PSMA-1007          2362s  test Dice {'GE-D690|18F-PSMA-1007': 0.522, 'GE-D690|68Ga-PSMA-11': 0.406, 'Siemens-TruePoint|68Ga-PSMA-11': 0.511, 'Siemens-mCT|18F-PSMA-1007': 0.657}
+[2026-12-14 00:37:49] [seed 0] loco_fedavg:GE-D690|68Ga-PSMA-11           2632s  test Dice {'GE-D690|18F-PSMA-1007': 0.492, 'GE-D690|68Ga-PSMA-11': 0.305, 'Siemens-TruePoint|68Ga-PSMA-11': 0.486, 'Siemens-mCT|18F-PSMA-1007': 0.654}
+[2026-12-14 00:38:25]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round   1/80  val=0.2598
+[2026-12-14 00:41:00]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  10/80  val=0.3647
+[2026-12-14 00:43:53]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  20/80  val=0.4501
+[2026-12-14 00:46:47]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  30/80  val=0.4770
+[2026-12-14 00:49:36]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  40/80  val=0.4713
+[2026-12-14 00:52:30]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  50/80  val=0.4731
+[2026-12-14 00:55:22]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  60/80  val=0.5148
+[2026-12-14 00:58:15]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  70/80  val=0.5062
+[2026-12-14 01:01:09]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  80/80  val=0.5256
+[2026-12-14 01:01:11] [seed 0] loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11   1402s  test Dice {'GE-D690|18F-PSMA-1007': 0.506, 'GE-D690|68Ga-PSMA-11': 0.362, 'Siemens-TruePoint|68Ga-PSMA-11': 0.486, 'Siemens-mCT|18F-PSMA-1007': 0.634}
+[2026-12-14 01:01:34]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round   1/80  val=0.1204
+[2026-12-14 01:03:19]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  10/80  val=0.2030
+[2026-12-14 01:05:17]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  20/80  val=0.2569
+[2026-12-14 01:07:14]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  30/80  val=0.3358
+[2026-12-14 01:09:12]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  40/80  val=0.4437
+[2026-12-14 01:11:08]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  50/80  val=0.4494
+[2026-12-14 01:13:06]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  60/80  val=0.4293
+[2026-12-14 01:14:59]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  70/80  val=0.4815
+[2026-12-14 01:16:51]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  80/80  val=0.4677
+[2026-12-14 01:16:53] [seed 0] loco_fedavg:Siemens-mCT|18F-PSMA-1007       936s  test Dice {'GE-D690|18F-PSMA-1007': 0.493, 'GE-D690|68Ga-PSMA-11': 0.377, 'Siemens-TruePoint|68Ga-PSMA-11': 0.492, 'Siemens-mCT|18F-PSMA-1007': 0.587}
+[2026-12-14 01:17:19]     loco_centralized:GE-D690|18F-PSMA-1007 epoch   1/80  val=0.2888
+[2026-12-14 01:19:34]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  10/80  val=0.3896
+[2026-12-14 01:22:09]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  20/80  val=0.5101
+[2026-12-14 01:24:39]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  30/80  val=0.5418
+[2026-12-14 01:27:09]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  40/80  val=0.5546
+[2026-12-14 01:29:39]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  50/80  val=0.5500
+[2026-12-14 01:32:09]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  60/80  val=0.3522
+[2026-12-14 01:34:39]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  70/80  val=0.4952
+[2026-12-14 01:37:10]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  80/80  val=0.5303
+[2026-12-14 01:37:12] [seed 0] loco_centralized:GE-D690|18F-PSMA-1007     1213s  test Dice {'GE-D690|18F-PSMA-1007': 0.456, 'GE-D690|68Ga-PSMA-11': 0.375, 'Siemens-TruePoint|68Ga-PSMA-11': 0.516, 'Siemens-mCT|18F-PSMA-1007': 0.646}
+[2026-12-14 01:37:36]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch   1/80  val=0.2798
+[2026-12-14 01:39:38]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  10/80  val=0.4177
+[2026-12-14 01:41:53]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  20/80  val=0.4406
+[2026-12-14 01:44:08]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  30/80  val=0.5331
+[2026-12-14 01:46:23]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  40/80  val=0.5625
+[2026-12-14 01:48:38]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  50/80  val=0.5541
+[2026-12-14 01:50:53]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  60/80  val=0.5777
+[2026-12-14 01:53:08]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  70/80  val=0.4404
+[2026-12-14 01:55:23]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  80/80  val=0.5708
+[2026-12-14 01:55:25] [seed 0] loco_centralized:GE-D690|68Ga-PSMA-11      1088s  test Dice {'GE-D690|18F-PSMA-1007': 0.493, 'GE-D690|68Ga-PSMA-11': 0.337, 'Siemens-TruePoint|68Ga-PSMA-11': 0.498, 'Siemens-mCT|18F-PSMA-1007': 0.617}
+[2026-12-14 01:55:54]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch   1/80  val=0.2768
+[2026-12-14 01:58:23]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  10/80  val=0.4695
+[2026-12-14 02:01:10]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  20/80  val=0.4774
+[2026-12-14 02:03:56]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  30/80  val=0.3818
+[2026-12-14 02:06:42]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  40/80  val=0.4248
+[2026-12-14 02:09:28]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  50/80  val=0.4650
+[2026-12-14 02:12:15]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  60/80  val=0.4474
+[2026-12-14 02:15:02]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  70/80  val=0.5272
+[2026-12-14 02:17:48]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  80/80  val=0.0000
+[2026-12-14 02:17:50] [seed 0] loco_centralized:Siemens-TruePoint|68Ga-PSMA-11   1339s  test Dice {'GE-D690|18F-PSMA-1007': 0.497, 'GE-D690|68Ga-PSMA-11': 0.389, 'Siemens-TruePoint|68Ga-PSMA-11': 0.485, 'Siemens-mCT|18F-PSMA-1007': 0.624}
+[2026-12-14 02:18:11]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch   1/80  val=0.2069
+[2026-12-14 02:19:51]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  10/80  val=0.4058
+[2026-12-14 02:21:42]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  20/80  val=0.3923
+[2026-12-14 02:23:33]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  30/80  val=0.4482
+[2026-12-14 02:25:24]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  40/80  val=0.3229
+[2026-12-14 02:27:15]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  50/80  val=0.1117
+[2026-12-14 02:29:06]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  60/80  val=0.0000
+[2026-12-14 02:30:57]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  70/80  val=0.1636
+[2026-12-14 02:32:48]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  80/80  val=0.0000
+[2026-12-14 02:32:50] [seed 0] loco_centralized:Siemens-mCT|18F-PSMA-1007    894s  test Dice {'GE-D690|18F-PSMA-1007': 0.443, 'GE-D690|68Ga-PSMA-11': 0.372, 'Siemens-TruePoint|68Ga-PSMA-11': 0.426, 'Siemens-mCT|18F-PSMA-1007': 0.571}
+[2026-12-14 02:33:20]     centralized epoch   1/80  val=0.3263
+[2026-12-14 02:36:32]     centralized epoch  10/80  val=0.4357
+[2026-12-14 02:40:05]     centralized epoch  20/80  val=0.4628
+[2026-12-14 02:43:40]     centralized epoch  30/80  val=0.5175
+[2026-12-14 02:47:14]     centralized epoch  40/80  val=0.3487
+[2026-12-14 02:50:48]     centralized epoch  50/80  val=0.5167
+[2026-12-14 02:54:22]     centralized epoch  60/80  val=0.4702
+[2026-12-14 02:57:55]     centralized epoch  70/80  val=0.3437
+[2026-12-14 03:01:29]     centralized epoch  80/80  val=0.3898
+[2026-12-14 03:01:31] [seed 1] centralized                                1719s  test Dice {'GE-D690|18F-PSMA-1007': 0.467, 'GE-D690|68Ga-PSMA-11': 0.37, 'Siemens-TruePoint|68Ga-PSMA-11': 0.493, 'Siemens-mCT|18F-PSMA-1007': 0.635}
+[2026-12-14 03:01:42]     local:GE-D690|18F-PSMA-1007 epoch   1/80  val=0.0047
+[2026-12-14 03:02:20]     local:GE-D690|18F-PSMA-1007 epoch  10/80  val=0.3089
+[2026-12-14 03:03:03]     local:GE-D690|18F-PSMA-1007 epoch  20/80  val=0.3808
+[2026-12-14 03:03:45]     local:GE-D690|18F-PSMA-1007 epoch  30/80  val=0.4432
+[2026-12-14 03:04:28]     local:GE-D690|18F-PSMA-1007 epoch  40/80  val=0.3959
+[2026-12-14 03:05:10]     local:GE-D690|18F-PSMA-1007 epoch  50/80  val=0.3751
+[2026-12-14 03:05:53]     local:GE-D690|18F-PSMA-1007 epoch  60/80  val=0.2486
+[2026-12-14 03:06:35]     local:GE-D690|18F-PSMA-1007 epoch  70/80  val=0.3493
+[2026-12-14 03:07:18]     local:GE-D690|18F-PSMA-1007 epoch  80/80  val=0.4094
+[2026-12-14 03:07:20] [seed 1] local:GE-D690|18F-PSMA-1007                 344s  test Dice {'GE-D690|18F-PSMA-1007': 0.371, 'GE-D690|68Ga-PSMA-11': 0.302, 'Siemens-TruePoint|68Ga-PSMA-11': 0.397, 'Siemens-mCT|18F-PSMA-1007': 0.462}
+[2026-12-14 03:07:28]     local:GE-D690|68Ga-PSMA-11 epoch   1/80  val=0.1435
+[2026-12-14 03:08:13]     local:GE-D690|68Ga-PSMA-11 epoch  10/80  val=0.3195
+[2026-12-14 03:09:03]     local:GE-D690|68Ga-PSMA-11 epoch  20/80  val=0.2087
+[2026-12-14 03:09:53]     local:GE-D690|68Ga-PSMA-11 epoch  30/80  val=0.2644
+[2026-12-14 03:10:43]     local:GE-D690|68Ga-PSMA-11 epoch  40/80  val=0.3940
+[2026-12-14 03:11:33]     local:GE-D690|68Ga-PSMA-11 epoch  50/80  val=0.2690
+[2026-12-14 03:12:23]     local:GE-D690|68Ga-PSMA-11 epoch  60/80  val=0.3364
+[2026-12-14 03:13:13]     local:GE-D690|68Ga-PSMA-11 epoch  70/80  val=0.3032
+[2026-12-14 03:14:03]     local:GE-D690|68Ga-PSMA-11 epoch  80/80  val=0.0000
+[2026-12-14 03:14:05] [seed 1] local:GE-D690|68Ga-PSMA-11                  405s  test Dice {'GE-D690|18F-PSMA-1007': 0.412, 'GE-D690|68Ga-PSMA-11': 0.318, 'Siemens-TruePoint|68Ga-PSMA-11': 0.336, 'Siemens-mCT|18F-PSMA-1007': 0.525}
+[2026-12-14 03:14:13]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch   1/80  val=0.0025
+[2026-12-14 03:14:43]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  10/80  val=0.1181
+[2026-12-14 03:15:16]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  20/80  val=0.2179
+[2026-12-14 03:15:49]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  30/80  val=0.1610
+[2026-12-14 03:16:22]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  40/80  val=0.3736
+[2026-12-14 03:16:56]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  50/80  val=0.5419
+[2026-12-14 03:17:29]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  60/80  val=0.2300
+[2026-12-14 03:18:02]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  70/80  val=0.4744
+[2026-12-14 03:18:35]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  80/80  val=0.4537
+[2026-12-14 03:18:37] [seed 1] local:Siemens-TruePoint|68Ga-PSMA-11        271s  test Dice {'GE-D690|18F-PSMA-1007': 0.425, 'GE-D690|68Ga-PSMA-11': 0.362, 'Siemens-TruePoint|68Ga-PSMA-11': 0.486, 'Siemens-mCT|18F-PSMA-1007': 0.574}
+[2026-12-14 03:18:50]     local:Siemens-mCT|18F-PSMA-1007 epoch   1/80  val=0.3139
+[2026-12-14 03:20:10]     local:Siemens-mCT|18F-PSMA-1007 epoch  10/80  val=0.4706
+[2026-12-14 03:21:38]     local:Siemens-mCT|18F-PSMA-1007 epoch  20/80  val=0.5051
+[2026-12-14 03:23:06]     local:Siemens-mCT|18F-PSMA-1007 epoch  30/80  val=0.5472
+[2026-12-14 03:24:36]     local:Siemens-mCT|18F-PSMA-1007 epoch  40/80  val=0.5646
+[2026-12-14 03:26:04]     local:Siemens-mCT|18F-PSMA-1007 epoch  50/80  val=0.5573
+[2026-12-14 03:27:33]     local:Siemens-mCT|18F-PSMA-1007 epoch  60/80  val=0.5629
+[2026-12-14 03:29:03]     local:Siemens-mCT|18F-PSMA-1007 epoch  70/80  val=0.5478
+[2026-12-14 03:30:32]     local:Siemens-mCT|18F-PSMA-1007 epoch  80/80  val=0.5311
+[2026-12-14 03:30:34] [seed 1] local:Siemens-mCT|18F-PSMA-1007             716s  test Dice {'GE-D690|18F-PSMA-1007': 0.459, 'GE-D690|68Ga-PSMA-11': 0.35, 'Siemens-TruePoint|68Ga-PSMA-11': 0.491, 'Siemens-mCT|18F-PSMA-1007': 0.644}
+[2026-12-14 03:31:06]     fedavg round   1/80  val=0.1902
+[2026-12-14 03:34:21]     fedavg round  10/80  val=0.4088
+[2026-12-14 03:37:59]     fedavg round  20/80  val=0.4776
+[2026-12-14 03:41:36]     fedavg round  30/80  val=0.5073
+[2026-12-14 03:45:14]     fedavg round  40/80  val=0.5242
+[2026-12-14 03:48:53]     fedavg round  50/80  val=0.5425
+[2026-12-14 03:52:33]     fedavg round  60/80  val=0.5386
+[2026-12-14 03:56:11]     fedavg round  70/80  val=0.5548
+[2026-12-14 03:59:49]     fedavg round  80/80  val=0.5540
+[2026-12-14 03:59:51] [seed 1] fedavg                                     1756s  test Dice {'GE-D690|18F-PSMA-1007': 0.46, 'GE-D690|68Ga-PSMA-11': 0.384, 'Siemens-TruePoint|68Ga-PSMA-11': 0.545, 'Siemens-mCT|18F-PSMA-1007': 0.615}
+[2026-12-14 04:00:14]     loco_fedavg:GE-D690|18F-PSMA-1007 round   1/80  val=0.1380
+[2026-12-14 04:02:35]     loco_fedavg:GE-D690|18F-PSMA-1007 round  10/80  val=0.3652
+[2026-12-14 04:05:13]     loco_fedavg:GE-D690|18F-PSMA-1007 round  20/80  val=0.4951
+[2026-12-14 04:07:50]     loco_fedavg:GE-D690|18F-PSMA-1007 round  30/80  val=0.4940
+[2026-12-14 04:10:28]     loco_fedavg:GE-D690|18F-PSMA-1007 round  40/80  val=0.5387
+[2026-12-14 04:13:06]     loco_fedavg:GE-D690|18F-PSMA-1007 round  50/80  val=0.5286
+[2026-12-14 04:15:43]     loco_fedavg:GE-D690|18F-PSMA-1007 round  60/80  val=0.5421
+[2026-12-14 04:18:20]     loco_fedavg:GE-D690|18F-PSMA-1007 round  70/80  val=0.5337
+[2026-12-14 04:20:57]     loco_fedavg:GE-D690|18F-PSMA-1007 round  80/80  val=0.5435
+[2026-12-14 04:20:59] [seed 1] loco_fedavg:GE-D690|18F-PSMA-1007          1267s  test Dice {'GE-D690|18F-PSMA-1007': 0.479, 'GE-D690|68Ga-PSMA-11': 0.375, 'Siemens-TruePoint|68Ga-PSMA-11': 0.483, 'Siemens-mCT|18F-PSMA-1007': 0.654}
+[2026-12-14 04:21:20]     loco_fedavg:GE-D690|68Ga-PSMA-11 round   1/80  val=0.1495
+[2026-12-14 04:23:26]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  10/80  val=0.3393
+[2026-12-14 04:25:44]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  20/80  val=0.4503
+[2026-12-14 04:28:01]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  30/80  val=0.4770
+[2026-12-14 04:30:19]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  40/80  val=0.5157
+[2026-12-14 04:32:37]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  50/80  val=0.4687
+[2026-12-14 04:34:55]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  60/80  val=0.5381
+[2026-12-14 04:37:12]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  70/80  val=0.5476
+[2026-12-14 04:39:29]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  80/80  val=0.4857
+[2026-12-14 04:39:31] [seed 1] loco_fedavg:GE-D690|68Ga-PSMA-11           1111s  test Dice {'GE-D690|18F-PSMA-1007': 0.462, 'GE-D690|68Ga-PSMA-11': 0.33, 'Siemens-TruePoint|68Ga-PSMA-11': 0.515, 'Siemens-mCT|18F-PSMA-1007': 0.648}
+[2026-12-14 04:39:57]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round   1/80  val=0.2110
+[2026-12-14 04:42:28]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  10/80  val=0.3824
+[2026-12-14 04:45:15]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  20/80  val=0.4251
+[2026-12-14 04:48:03]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  30/80  val=0.4399
+[2026-12-14 04:50:50]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  40/80  val=0.5077
+[2026-12-14 04:53:37]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  50/80  val=0.5038
+[2026-12-14 04:56:26]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  60/80  val=0.4885
+[2026-12-14 04:59:12]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  70/80  val=0.5188
+[2026-12-14 05:01:59]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  80/80  val=0.5573
+[2026-12-14 05:02:01] [seed 1] loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11   1348s  test Dice {'GE-D690|18F-PSMA-1007': 0.498, 'GE-D690|68Ga-PSMA-11': 0.388, 'Siemens-TruePoint|68Ga-PSMA-11': 0.461, 'Siemens-mCT|18F-PSMA-1007': 0.641}
+[2026-12-14 05:02:20]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round   1/80  val=0.0450
+[2026-12-14 05:04:01]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  10/80  val=0.2530
+[2026-12-14 05:05:54]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  20/80  val=0.3143
+[2026-12-14 05:07:47]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  30/80  val=0.4403
+[2026-12-14 05:09:40]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  40/80  val=0.4276
+[2026-12-14 05:11:33]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  50/80  val=0.4610
+[2026-12-14 05:13:26]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  60/80  val=0.2652
+[2026-12-14 05:15:19]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  70/80  val=0.4891
+[2026-12-14 05:17:11]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  80/80  val=0.4908
+[2026-12-14 05:17:13] [seed 1] loco_fedavg:Siemens-mCT|18F-PSMA-1007       911s  test Dice {'GE-D690|18F-PSMA-1007': 0.429, 'GE-D690|68Ga-PSMA-11': 0.384, 'Siemens-TruePoint|68Ga-PSMA-11': 0.511, 'Siemens-mCT|18F-PSMA-1007': 0.597}
+[2026-12-14 05:17:35]     loco_centralized:GE-D690|18F-PSMA-1007 epoch   1/80  val=0.2990
+[2026-12-14 05:19:51]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  10/80  val=0.4331
+[2026-12-14 05:22:22]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  20/80  val=0.5179
+[2026-12-14 05:24:53]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  30/80  val=0.5110
+[2026-12-14 05:27:25]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  40/80  val=0.5226
+[2026-12-14 05:29:56]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  50/80  val=0.4892
+[2026-12-14 05:32:27]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  60/80  val=0.5690
+[2026-12-14 05:34:58]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  70/80  val=0.5779
+[2026-12-14 05:37:30]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  80/80  val=0.5396
+[2026-12-14 05:37:32] [seed 1] loco_centralized:GE-D690|18F-PSMA-1007     1217s  test Dice {'GE-D690|18F-PSMA-1007': 0.48, 'GE-D690|68Ga-PSMA-11': 0.407, 'Siemens-TruePoint|68Ga-PSMA-11': 0.51, 'Siemens-mCT|18F-PSMA-1007': 0.624}
+[2026-12-14 05:37:52]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch   1/80  val=0.2621
+[2026-12-14 05:39:54]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  10/80  val=0.4031
+[2026-12-14 05:42:10]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  20/80  val=0.5132
+[2026-12-14 05:44:25]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  30/80  val=0.5018
+[2026-12-14 05:46:41]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  40/80  val=0.2929
+[2026-12-14 05:48:57]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  50/80  val=0.4804
+[2026-12-14 05:51:13]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  60/80  val=0.5308
+[2026-12-14 05:53:28]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  70/80  val=0.5472
+[2026-12-14 05:55:44]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  80/80  val=0.5370
+[2026-12-14 05:55:46] [seed 1] loco_centralized:GE-D690|68Ga-PSMA-11      1093s  test Dice {'GE-D690|18F-PSMA-1007': 0.475, 'GE-D690|68Ga-PSMA-11': 0.308, 'Siemens-TruePoint|68Ga-PSMA-11': 0.443, 'Siemens-mCT|18F-PSMA-1007': 0.614}
+[2026-12-14 05:56:10]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch   1/80  val=0.2701
+[2026-12-14 05:58:39]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  10/80  val=0.3140
+[2026-12-14 06:01:24]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  20/80  val=0.2297
+[2026-12-14 06:04:10]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  30/80  val=0.5016
+[2026-12-14 06:06:55]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  40/80  val=0.4486
+[2026-12-14 06:09:41]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  50/80  val=0.4652
+[2026-12-14 06:12:26]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  60/80  val=0.5003
+[2026-12-14 06:15:12]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  70/80  val=0.5033
+[2026-12-14 06:17:57]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  80/80  val=0.4281
+[2026-12-14 06:18:00] [seed 1] loco_centralized:Siemens-TruePoint|68Ga-PSMA-11   1332s  test Dice {'GE-D690|18F-PSMA-1007': 0.457, 'GE-D690|68Ga-PSMA-11': 0.408, 'Siemens-TruePoint|68Ga-PSMA-11': 0.49, 'Siemens-mCT|18F-PSMA-1007': 0.628}
+[2026-12-14 06:18:21]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch   1/80  val=0.2512
+[2026-12-14 06:20:02]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  10/80  val=0.1574
+[2026-12-14 06:21:55]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  20/80  val=0.4004
+[2026-12-14 06:23:48]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  30/80  val=0.1978
+[2026-12-14 06:25:41]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  40/80  val=0.4053
+[2026-12-14 06:27:33]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  50/80  val=0.0000
+[2026-12-14 06:29:26]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  60/80  val=0.0000
+[2026-12-14 06:31:18]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  70/80  val=0.2456
+[2026-12-14 06:33:11]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  80/80  val=0.4022
+[2026-12-14 06:33:13] [seed 1] loco_centralized:Siemens-mCT|18F-PSMA-1007    907s  test Dice {'GE-D690|18F-PSMA-1007': 0.401, 'GE-D690|68Ga-PSMA-11': 0.311, 'Siemens-TruePoint|68Ga-PSMA-11': 0.412, 'Siemens-mCT|18F-PSMA-1007': 0.444}
+[2026-12-14 06:33:42]     centralized epoch   1/80  val=0.2823
+[2026-12-14 06:36:56]     centralized epoch  10/80  val=0.4658
+[2026-12-14 06:40:31]     centralized epoch  20/80  val=0.5216
+[2026-12-14 06:44:06]     centralized epoch  30/80  val=0.4318
+[2026-12-14 06:47:40]     centralized epoch  40/80  val=0.3698
+[2026-12-14 06:51:15]     centralized epoch  50/80  val=0.5156
+[2026-12-14 06:54:50]     centralized epoch  60/80  val=0.4258
+[2026-12-14 06:58:25]     centralized epoch  70/80  val=0.5247
+[2026-12-14 07:02:00]     centralized epoch  80/80  val=0.2415
+[2026-12-14 07:02:02] [seed 2] centralized                                1728s  test Dice {'GE-D690|18F-PSMA-1007': 0.459, 'GE-D690|68Ga-PSMA-11': 0.393, 'Siemens-TruePoint|68Ga-PSMA-11': 0.559, 'Siemens-mCT|18F-PSMA-1007': 0.641}
+[2026-12-14 07:02:09]     local:GE-D690|18F-PSMA-1007 epoch   1/80  val=0.1907
+[2026-12-14 07:02:48]     local:GE-D690|18F-PSMA-1007 epoch  10/80  val=0.2752
+[2026-12-14 07:03:31]     local:GE-D690|18F-PSMA-1007 epoch  20/80  val=0.2448
+[2026-12-14 07:04:13]     local:GE-D690|18F-PSMA-1007 epoch  30/80  val=0.3645
+[2026-12-14 07:04:56]     local:GE-D690|18F-PSMA-1007 epoch  40/80  val=0.3757
+[2026-12-14 07:05:39]     local:GE-D690|18F-PSMA-1007 epoch  50/80  val=0.4556
+[2026-12-14 07:06:22]     local:GE-D690|18F-PSMA-1007 epoch  60/80  val=0.4019
+[2026-12-14 07:07:04]     local:GE-D690|18F-PSMA-1007 epoch  70/80  val=0.3097
+[2026-12-14 07:07:47]     local:GE-D690|18F-PSMA-1007 epoch  80/80  val=0.3214
+[2026-12-14 07:07:49] [seed 2] local:GE-D690|18F-PSMA-1007                 346s  test Dice {'GE-D690|18F-PSMA-1007': 0.428, 'GE-D690|68Ga-PSMA-11': 0.312, 'Siemens-TruePoint|68Ga-PSMA-11': 0.429, 'Siemens-mCT|18F-PSMA-1007': 0.543}
+[2026-12-14 07:07:58]     local:GE-D690|68Ga-PSMA-11 epoch   1/80  val=0.1736
+[2026-12-14 07:08:43]     local:GE-D690|68Ga-PSMA-11 epoch  10/80  val=0.3047
+[2026-12-14 07:09:33]     local:GE-D690|68Ga-PSMA-11 epoch  20/80  val=0.4119
+[2026-12-14 07:10:23]     local:GE-D690|68Ga-PSMA-11 epoch  30/80  val=0.3581
+[2026-12-14 07:11:14]     local:GE-D690|68Ga-PSMA-11 epoch  40/80  val=0.4105
+[2026-12-14 07:12:04]     local:GE-D690|68Ga-PSMA-11 epoch  50/80  val=0.0000
+[2026-12-14 07:12:54]     local:GE-D690|68Ga-PSMA-11 epoch  60/80  val=0.0000
+[2026-12-14 07:13:44]     local:GE-D690|68Ga-PSMA-11 epoch  70/80  val=0.0000
+[2026-12-14 07:14:34]     local:GE-D690|68Ga-PSMA-11 epoch  80/80  val=0.0000
+[2026-12-14 07:14:36] [seed 2] local:GE-D690|68Ga-PSMA-11                  407s  test Dice {'GE-D690|18F-PSMA-1007': 0.429, 'GE-D690|68Ga-PSMA-11': 0.362, 'Siemens-TruePoint|68Ga-PSMA-11': 0.466, 'Siemens-mCT|18F-PSMA-1007': 0.578}
+[2026-12-14 07:14:42]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch   1/80  val=0.0570
+[2026-12-14 07:15:12]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  10/80  val=0.1398
+[2026-12-14 07:15:45]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  20/80  val=0.1720
+[2026-12-14 07:16:18]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  30/80  val=0.4552
+[2026-12-14 07:16:52]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  40/80  val=0.4529
+[2026-12-14 07:17:25]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  50/80  val=0.4954
+[2026-12-14 07:17:58]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  60/80  val=0.5302
+[2026-12-14 07:18:32]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  70/80  val=0.3628
+[2026-12-14 07:19:05]     local:Siemens-TruePoint|68Ga-PSMA-11 epoch  80/80  val=0.5569
+[2026-12-14 07:19:07] [seed 2] local:Siemens-TruePoint|68Ga-PSMA-11        269s  test Dice {'GE-D690|18F-PSMA-1007': 0.439, 'GE-D690|68Ga-PSMA-11': 0.363, 'Siemens-TruePoint|68Ga-PSMA-11': 0.479, 'Siemens-mCT|18F-PSMA-1007': 0.587}
+[2026-12-14 07:19:20]     local:Siemens-mCT|18F-PSMA-1007 epoch   1/80  val=0.3467
+[2026-12-14 07:20:39]     local:Siemens-mCT|18F-PSMA-1007 epoch  10/80  val=0.4183
+[2026-12-14 07:22:08]     local:Siemens-mCT|18F-PSMA-1007 epoch  20/80  val=0.5182
+[2026-12-14 07:23:36]     local:Siemens-mCT|18F-PSMA-1007 epoch  30/80  val=0.5982
+[2026-12-14 07:25:04]     local:Siemens-mCT|18F-PSMA-1007 epoch  40/80  val=0.5879
+[2026-12-14 07:26:32]     local:Siemens-mCT|18F-PSMA-1007 epoch  50/80  val=0.5769
+[2026-12-14 07:28:00]     local:Siemens-mCT|18F-PSMA-1007 epoch  60/80  val=0.5370
+[2026-12-14 07:29:28]     local:Siemens-mCT|18F-PSMA-1007 epoch  70/80  val=0.6215
+[2026-12-14 07:30:56]     local:Siemens-mCT|18F-PSMA-1007 epoch  80/80  val=0.6122
+[2026-12-14 07:30:58] [seed 2] local:Siemens-mCT|18F-PSMA-1007             711s  test Dice {'GE-D690|18F-PSMA-1007': 0.45, 'GE-D690|68Ga-PSMA-11': 0.343, 'Siemens-TruePoint|68Ga-PSMA-11': 0.506, 'Siemens-mCT|18F-PSMA-1007': 0.65}
+[2026-12-14 07:31:30]     fedavg round   1/80  val=0.2383
+[2026-12-14 07:34:44]     fedavg round  10/80  val=0.3118
+[2026-12-14 07:38:20]     fedavg round  20/80  val=0.4833
+[2026-12-14 07:41:56]     fedavg round  30/80  val=0.5340
+[2026-12-14 07:45:32]     fedavg round  40/80  val=0.5401
+[2026-12-14 07:49:09]     fedavg round  50/80  val=0.5536
+[2026-12-14 07:52:44]     fedavg round  60/80  val=0.5670
+[2026-12-14 07:56:19]     fedavg round  70/80  val=0.5410
+[2026-12-14 07:59:54]     fedavg round  80/80  val=0.5587
+[2026-12-14 07:59:56] [seed 2] fedavg                                     1736s  test Dice {'GE-D690|18F-PSMA-1007': 0.51, 'GE-D690|68Ga-PSMA-11': 0.38, 'Siemens-TruePoint|68Ga-PSMA-11': 0.513, 'Siemens-mCT|18F-PSMA-1007': 0.648}
+[2026-12-14 08:00:22]     loco_fedavg:GE-D690|18F-PSMA-1007 round   1/80  val=0.2908
+[2026-12-14 08:02:39]     loco_fedavg:GE-D690|18F-PSMA-1007 round  10/80  val=0.3314
+[2026-12-14 08:05:10]     loco_fedavg:GE-D690|18F-PSMA-1007 round  20/80  val=0.4476
+[2026-12-14 08:07:42]     loco_fedavg:GE-D690|18F-PSMA-1007 round  30/80  val=0.4894
+[2026-12-14 08:10:14]     loco_fedavg:GE-D690|18F-PSMA-1007 round  40/80  val=0.5177
+[2026-12-14 08:12:46]     loco_fedavg:GE-D690|18F-PSMA-1007 round  50/80  val=0.5603
+[2026-12-14 08:15:19]     loco_fedavg:GE-D690|18F-PSMA-1007 round  60/80  val=0.5750
+[2026-12-14 08:17:51]     loco_fedavg:GE-D690|18F-PSMA-1007 round  70/80  val=0.5879
+[2026-12-14 08:20:22]     loco_fedavg:GE-D690|18F-PSMA-1007 round  80/80  val=0.5763
+[2026-12-14 08:20:24] [seed 2] loco_fedavg:GE-D690|18F-PSMA-1007          1223s  test Dice {'GE-D690|18F-PSMA-1007': 0.476, 'GE-D690|68Ga-PSMA-11': 0.36, 'Siemens-TruePoint|68Ga-PSMA-11': 0.478, 'Siemens-mCT|18F-PSMA-1007': 0.64}
+[2026-12-14 08:20:49]     loco_fedavg:GE-D690|68Ga-PSMA-11 round   1/80  val=0.2722
+[2026-12-14 08:22:53]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  10/80  val=0.3429
+[2026-12-14 08:25:11]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  20/80  val=0.4035
+[2026-12-14 08:27:28]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  30/80  val=0.4576
+[2026-12-14 08:29:47]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  40/80  val=0.5165
+[2026-12-14 08:32:05]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  50/80  val=0.5412
+[2026-12-14 08:34:24]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  60/80  val=0.5707
+[2026-12-14 08:36:42]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  70/80  val=0.5696
+[2026-12-14 08:39:00]     loco_fedavg:GE-D690|68Ga-PSMA-11 round  80/80  val=0.5931
+[2026-12-14 08:39:02] [seed 2] loco_fedavg:GE-D690|68Ga-PSMA-11           1113s  test Dice {'GE-D690|18F-PSMA-1007': 0.503, 'GE-D690|68Ga-PSMA-11': 0.376, 'Siemens-TruePoint|68Ga-PSMA-11': 0.495, 'Siemens-mCT|18F-PSMA-1007': 0.642}
+[2026-12-14 08:39:32]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round   1/80  val=0.2576
+[2026-12-14 08:42:02]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  10/80  val=0.3136
+[2026-12-14 08:44:49]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  20/80  val=0.4334
+[2026-12-14 08:47:37]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  30/80  val=0.4714
+[2026-12-14 08:50:24]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  40/80  val=0.4730
+[2026-12-14 08:53:11]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  50/80  val=0.5007
+[2026-12-14 08:55:58]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  60/80  val=0.4634
+[2026-12-14 08:58:46]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  70/80  val=0.5153
+[2026-12-14 09:01:33]     loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11 round  80/80  val=0.5160
+[2026-12-14 09:01:35] [seed 2] loco_fedavg:Siemens-TruePoint|68Ga-PSMA-11   1348s  test Dice {'GE-D690|18F-PSMA-1007': 0.527, 'GE-D690|68Ga-PSMA-11': 0.363, 'Siemens-TruePoint|68Ga-PSMA-11': 0.479, 'Siemens-mCT|18F-PSMA-1007': 0.644}
+[2026-12-14 09:01:53]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round   1/80  val=0.1643
+[2026-12-14 09:03:35]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  10/80  val=0.2273
+[2026-12-14 09:05:28]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  20/80  val=0.3015
+[2026-12-14 09:07:21]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  30/80  val=0.3701
+[2026-12-14 09:09:13]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  40/80  val=0.3892
+[2026-12-14 09:11:06]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  50/80  val=0.4883
+[2026-12-14 09:12:59]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  60/80  val=0.4733
+[2026-12-14 09:14:52]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  70/80  val=0.4580
+[2026-12-14 09:16:45]     loco_fedavg:Siemens-mCT|18F-PSMA-1007 round  80/80  val=0.4511
+[2026-12-14 09:16:47] [seed 2] loco_fedavg:Siemens-mCT|18F-PSMA-1007       911s  test Dice {'GE-D690|18F-PSMA-1007': 0.456, 'GE-D690|68Ga-PSMA-11': 0.375, 'Siemens-TruePoint|68Ga-PSMA-11': 0.481, 'Siemens-mCT|18F-PSMA-1007': 0.589}
+[2026-12-14 09:17:14]     loco_centralized:GE-D690|18F-PSMA-1007 epoch   1/80  val=0.3210
+[2026-12-14 09:19:31]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  10/80  val=0.4684
+[2026-12-14 09:22:02]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  20/80  val=0.5250
+[2026-12-14 09:24:33]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  30/80  val=0.4449
+[2026-12-14 09:27:04]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  40/80  val=0.5330
+[2026-12-14 09:29:36]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  50/80  val=0.5495
+[2026-12-14 09:32:07]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  60/80  val=0.4969
+[2026-12-14 09:34:38]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  70/80  val=0.5695
+[2026-12-14 09:37:10]     loco_centralized:GE-D690|18F-PSMA-1007 epoch  80/80  val=0.5701
+[2026-12-14 09:37:12] [seed 2] loco_centralized:GE-D690|18F-PSMA-1007     1219s  test Dice {'GE-D690|18F-PSMA-1007': 0.474, 'GE-D690|68Ga-PSMA-11': 0.381, 'Siemens-TruePoint|68Ga-PSMA-11': 0.508, 'Siemens-mCT|18F-PSMA-1007': 0.61}
+[2026-12-14 09:37:32]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch   1/80  val=0.3039
+[2026-12-14 09:39:34]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  10/80  val=0.4441
+[2026-12-14 09:41:50]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  20/80  val=0.5163
+[2026-12-14 09:44:07]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  30/80  val=0.5588
+[2026-12-14 09:46:23]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  40/80  val=0.4674
+[2026-12-14 09:48:39]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  50/80  val=0.5149
+[2026-12-14 09:50:55]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  60/80  val=0.5253
+[2026-12-14 09:53:11]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  70/80  val=0.4473
+[2026-12-14 09:55:26]     loco_centralized:GE-D690|68Ga-PSMA-11 epoch  80/80  val=0.5570
+[2026-12-14 09:55:29] [seed 2] loco_centralized:GE-D690|68Ga-PSMA-11      1095s  test Dice {'GE-D690|18F-PSMA-1007': 0.515, 'GE-D690|68Ga-PSMA-11': 0.39, 'Siemens-TruePoint|68Ga-PSMA-11': 0.56, 'Siemens-mCT|18F-PSMA-1007': 0.661}
+[2026-12-14 09:55:57]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch   1/80  val=0.2587
+[2026-12-14 09:58:26]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  10/80  val=0.3898
+[2026-12-14 10:01:12]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  20/80  val=0.4718
+[2026-12-14 10:03:58]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  30/80  val=0.4309
+[2026-12-14 10:06:43]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  40/80  val=0.0000
+[2026-12-14 10:09:30]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  50/80  val=0.0000
+[2026-12-14 10:12:16]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  60/80  val=0.4220
+[2026-12-14 10:15:02]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  70/80  val=0.4832
+[2026-12-14 10:17:48]     loco_centralized:Siemens-TruePoint|68Ga-PSMA-11 epoch  80/80  val=0.4192
+[2026-12-14 10:17:50] [seed 2] loco_centralized:Siemens-TruePoint|68Ga-PSMA-11   1336s  test Dice {'GE-D690|18F-PSMA-1007': 0.482, 'GE-D690|68Ga-PSMA-11': 0.418, 'Siemens-TruePoint|68Ga-PSMA-11': 0.472, 'Siemens-mCT|18F-PSMA-1007': 0.615}
+[2026-12-14 10:18:12]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch   1/80  val=0.1945
+[2026-12-14 10:19:53]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  10/80  val=0.1771
+[2026-12-14 10:21:45]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  20/80  val=0.4172
+[2026-12-14 10:23:36]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  30/80  val=0.0000
+[2026-12-14 10:25:29]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  40/80  val=0.0000
+[2026-12-14 10:27:20]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  50/80  val=0.0000
+[2026-12-14 10:29:13]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  60/80  val=0.0000
+[2026-12-14 10:31:04]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  70/80  val=0.0000
+[2026-12-14 10:32:56]     loco_centralized:Siemens-mCT|18F-PSMA-1007 epoch  80/80  val=0.0000
+[2026-12-14 10:32:58] [seed 2] loco_centralized:Siemens-mCT|18F-PSMA-1007    903s  test Dice {'GE-D690|18F-PSMA-1007': 0.404, 'GE-D690|68Ga-PSMA-11': 0.298, 'Siemens-TruePoint|68Ga-PSMA-11': 0.336, 'Siemens-mCT|18F-PSMA-1007': 0.515}
+[2026-12-14 10:32:58] done in 595.2 min

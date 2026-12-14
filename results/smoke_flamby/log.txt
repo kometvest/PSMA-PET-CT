@@ -1,0 +1,102 @@
+[2026-09-19 15:55:03] Fed-TCGA-BRCA: 1088 patients, centers [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]
+[2026-09-19 15:55:03] part    test  train
+center             
+0         63    248
+1         40    156
+2         42    164
+3         33    129
+4         33    129
+5         11     40
+[2026-09-19 15:55:03] --- seed 0
+[2026-09-19 15:55:12] Fed-TCGA-BRCA: 1088 patients, centers [0, 1, 2, 3, 4, 5]
+[2026-09-19 15:55:12] part    test  train
+center             
+0         63    248
+1         40    156
+2         42    164
+3         33    129
+4         33    129
+5         11     40
+[2026-09-19 15:55:12] --- seed 0
+[2026-09-19 15:55:26] --- seed 1
+[2026-09-19 15:55:39] --- seed 2
+[2026-09-19 15:55:51] # FLamby Fed-TCGA-BRCA smoke test
+
+Seeds: [0, 1, 2]. Linear Cox model, Adam lr 0.1, batch 8, 30 epochs (FedAvg: 30 rounds x 1 local epoch).
+
+## Pooled test C-index (mean ± SD over seeds; 'local' = average of the 6 local models)
+
+| family | mean | std |
+|---|---|---|
+| centralized | 0.678 | 0.144 |
+| fedavg | 0.772 | 0.019 |
+| local | 0.679 | 0.027 |
+| loco_fedavg | 0.766 | 0.016 |
+
+## Per-center test C-index (mean over seeds)
+
+| row | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| centralized | 0.768 | 0.53 | 0.682 | 0.701 | 0.766 | 0.667 |
+| fedavg | 0.855 | 0.644 | 0.898 | 0.562 | 0.73 | 1 |
+| local (own center) | 0.678 | 0.485 | 0.849 | 0.653 | 0.901 | 1 |
+
+## FedAvg trained without center k, tested on k
+
+| test_center | mean | std |
+|---|---|---|
+| 0 | 0.843 | 0.02 |
+| 1 | 0.689 | 0.057 |
+| 2 | 0.861 | 0.033 |
+| 3 | 0.535 | 0.032 |
+| 4 | 0.603 | 0.101 |
+| 5 | 1 | 0 |
+
+Pass criteria: every arm runs; centralized and FedAvg pooled C-index clearly above 0.5 and within a few points of each other. Small centers (5: 11 test patients) are noisy by design.
+
+[2026-09-19 15:56:08] Fed-TCGA-BRCA: 1088 patients, centers [0, 1, 2, 3, 4, 5]
+[2026-09-19 15:56:08] part    test  train
+center             
+0         63    248
+1         40    156
+2         42    164
+3         33    129
+4         33    129
+5         11     40
+[2026-09-19 15:56:08] --- seed 0
+[2026-09-19 15:56:21] --- seed 1
+[2026-09-19 15:56:33] --- seed 2
+[2026-09-19 15:56:46] # FLamby Fed-TCGA-BRCA smoke test
+
+Seeds: [0, 1, 2]. Linear Cox model, Adam lr 0.1, batch 8, 30 epochs (FedAvg: 30 rounds x 1 local epoch). Age scaled by 1/100.
+
+## Pooled test C-index (mean ± SD over seeds; 'local' = average of the 6 local models)
+
+| family | mean | std |
+|---|---|---|
+| centralized | 0.775 | 0.042 |
+| fedavg | 0.771 | 0.004 |
+| local | 0.659 | 0.018 |
+| loco_fedavg | 0.758 | 0.006 |
+
+## Per-center test C-index (mean over seeds)
+
+| row | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| centralized | 0.824 | 0.576 | 0.809 | 0.493 | 0.936 | 0.667 |
+| fedavg | 0.857 | 0.621 | 0.91 | 0.597 | 0.759 | 1 |
+| local (own center) | 0.679 | 0.53 | 0.873 | 0.625 | 0.887 | 1 |
+
+## FedAvg trained without center k, tested on k
+
+| test_center | mean | std |
+|---|---|---|
+| 0 | 0.829 | 0.005 |
+| 1 | 0.682 | 0.039 |
+| 2 | 0.867 | 0.014 |
+| 3 | 0.514 | 0.012 |
+| 4 | 0.667 | 0.012 |
+| 5 | 1 | 0 |
+
+Pass criteria: every arm runs; centralized and FedAvg pooled C-index clearly above 0.5 and within a few points of each other. Small centers (5: 11 test patients) are noisy by design.
+
