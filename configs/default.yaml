@@ -1,0 +1,56 @@
+# Default configuration for the real PSMA-PET-CT-Lesions pipeline.
+# Paths are relative to the repository root.
+
+paths:
+  dicom_dir: /Volumes/Hayung/FEDPSMA_DATA/dicom          # raw DICOM downloaded from TCIA
+  nifti_dir: /Volumes/Hayung/FEDPSMA_DATA/nifti          # canonical per-study NIfTI: SUV, CTres, SEG
+  mip_dir: /Volumes/Hayung/FEDPSMA_DATA/mip              # 2D MIP .npz files (Phase 1 model input)
+  audit_dir: data/audit          # TCIA metadata audit outputs
+  metadata_csv: data/metadata.csv
+  splits_csv: data/splits.csv
+  results_dir: results
+
+tcia:
+  collection: PSMA-PET-CT-Lesions
+  api_base: https://services.cancerimagingarchive.net/nbia-api/services/v1
+  workers: 6                     # parallel header requests during the audit
+
+# Optional: shorten long DICOM ManufacturerModelName strings for tables/plots.
+# Keys are matched case-insensitively as substrings of the raw model name.
+scanner_aliases:
+  "discovery 690": GE-D690
+  "mct": Siemens-mCT
+  "truepoint": Siemens-TruePoint
+  "biograph64": Siemens-TruePoint
+
+mip:
+  spacing_mm: 2.0                # isotropic resampling before projection
+  height: 960                    # cranio-caudal pixels (head at top)
+  width: 352                     # left-right pixels
+  suv_clip: 50.0                 # log1p(clip(SUV)) / log1p(suv_clip) -> [0, 1]
+  previews: 40                   # QC preview PNGs to write
+
+clients:
+  keys: [scanner, tracer]        # acquisition-domain definition
+  min_client_studies: 60         # cells smaller than this are merged
+  merge_priority: tracer         # merge small cells into the largest client sharing this key
+
+splits:
+  fractions: {train: 0.7, val: 0.1, test: 0.2}
+  seed: 2026
+
+train:
+  epochs: 40                     # total local-epoch budget, identical for every arm
+  local_epochs_per_round: 1      # FedAvg: rounds = epochs / local_epochs_per_round
+  batch_size: 16
+  lr: 0.001
+  base_channels: 16
+  fedprox_mu: 0.01               # only used by the fedprox arm (SHOULD)
+  threshold: 0.5
+  num_threads: 0                 # 0 = torch default
+
+experiments:
+  seeds: [0, 1, 2]
+  # MUST arms: centralized, local, fedavg, loco_fedavg
+  # SHOULD arms: loco_centralized, fedprox
+  arms: [centralized, local, fedavg, loco_fedavg, loco_centralized]

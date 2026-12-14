@@ -1,0 +1,51 @@
+# Synthetic end-to-end demo: small 8 mm volumes so the whole matrix runs on a laptop CPU.
+paths:
+  dicom_dir: data_synthetic/dicom
+  nifti_dir: data_synthetic/nifti
+  mip_dir: data_synthetic/mip
+  audit_dir: data_synthetic/audit
+  metadata_csv: data_synthetic/metadata.csv
+  splits_csv: data_synthetic/splits.csv
+  results_dir: results_synthetic
+
+tcia:
+  collection: PSMA-PET-CT-Lesions
+  api_base: https://services.cancerimagingarchive.net/nbia-api/services/v1
+  workers: 6
+
+scanner_aliases: {}
+
+synthetic:
+  scale: 0.5          # fraction of the (assumed) 597-study cross-table to generate
+  positive_rate: 0.9
+  seed: 7
+
+mip:
+  spacing_mm: 8.0
+  height: 128
+  width: 64
+  suv_clip: 50.0
+  previews: 12
+
+clients:
+  keys: [scanner, tracer]
+  min_client_studies: 30
+  merge_priority: tracer
+
+splits:
+  fractions: {train: 0.7, val: 0.1, test: 0.2}
+  seed: 2026
+
+train:
+  epochs: 20
+  local_epochs_per_round: 1
+  batch_size: 16
+  lr: 0.001
+  base_channels: 12
+  fedprox_mu: 0.01
+  threshold: 0.5
+  num_threads: 2
+
+experiments:
+  seeds: [0, 1, 2]
+  arms: [centralized, local, fedavg, loco_fedavg, loco_centralized]

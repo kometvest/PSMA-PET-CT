@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "FedPSMA: leave-one-domain-out federated lesion segmentation on PSMA PET/CT"
+message: "If you use this software or its derived data, please cite the preprint and the source imaging collection."
+type: software
+authors:
+  - family-names: Kim
+    given-names: Minseo
+    affiliation: "Asperitas Inc."
+license: MIT
+references:
+  - type: data
+    title: "A whole-body PSMA-PET/CT dataset with manually annotated tumor lesions (Version 2)"
+    doi: 10.7937/R7EP-3X37
+    year: 2026
